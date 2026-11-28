@@ -4,7 +4,9 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Christian Pothier</title>
+    <title>Christian Pothier | Finance &amp; Markets</title>
+    <meta name="description" content="Christian Pothier is a finance student interested in investing, financial markets, and analytical problem-solving.">
+    <meta name="theme-color" content="#f7f6f2">
     <link rel="icon" type="image/x-icon" href="linkedinpfp.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -124,118 +126,13 @@
             </div>
         </div>
 
-        <!-- FAVORITE STUFF -->
-        <div class="favorite-section reveal">
-
-            <div class="favorite-section-heading">
-                <h2>My Favorite Stuff<span>.</span></h2>
-                <p>A little collection of things I enjoy.</p>
+        <!-- INTERACTIVE EARTH -->
+        <div class="globe-panel reveal">
+            <div class="globe-stage" id="globe-stage">
+                <canvas id="earth-canvas" aria-label="Interactive 3D Earth. Drag to rotate."></canvas>
+                <div class="globe-loading" id="globe-loading">Loading country lines...</div>
             </div>
-
-            <div class="game-wrapper">
-
-                <div class="game-stage">
-                    <div class="game-stage-inner">
-
-                        <!-- FRONT: MINESWEEPER -->
-                        <div class="game-screen game-screen-front">
-                            <div class="hero-game" aria-label="Playable Minesweeper game">
-
-                                <div class="minesweeper-heading">
-                                    <h3>Minesweeper</h3>
-                                </div>
-
-                                <div class="game-status-bar">
-                                    <div class="game-counter">
-                                        <span>MINES</span>
-                                        <output id="mine-count">010</output>
-                                    </div>
-
-                                    <button
-                                        class="game-reset"
-                                        type="button"
-                                        data-new-game
-                                        aria-label="Start a new game"
-                                        title="New game"
-                                    >☺</button>
-
-                                    <div class="game-counter game-clock">
-                                        <span>TIME</span>
-                                        <output id="game-timer">000</output>
-                                    </div>
-                                </div>
-
-                                <div class="game-modes" role="group" aria-label="Cell action mode">
-                                    <button type="button" data-mode="reveal" aria-pressed="true">Reveal</button>
-                                    <button type="button" data-mode="flag" aria-pressed="false">Flag</button>
-                                </div>
-
-                                <div
-                                    class="mine-board"
-                                    id="mine-board"
-                                    role="grid"
-                                    aria-label="Minesweeper Classic beginner board"
-                                    aria-describedby="game-message"
-                                ></div>
-
-                                <p
-                                    class="game-message"
-                                    id="game-message"
-                                    role="status"
-                                    aria-live="polite"
-                                >
-                                    Pick a square to start.
-                                </p>
-
-                                <p class="game-hint">
-                                    Choose Reveal or Flag. Right-click also flags a square.
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- BACK: MUSIC PLAYER -->
-                        <div class="game-screen game-screen-back">
-                            <div class="music-player">
-
-                                <div class="music-topline">
-                                    <span class="game-title">Now Playing</span>
-                                    <span class="game-level">Favorite Song</span>
-                                </div>
-
-                                <div class="music-video-container">
-                                    <iframe
-                                        id="favorite-video"
-                                        src="about:blank"
-                                        data-src="https://www.youtube-nocookie.com/embed/jSPpbOGnFgk?autoplay=1&rel=0"
-                                        title="Favorite song"
-                                        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
-                                        referrerpolicy="strict-origin-when-cross-origin"
-                                        allowfullscreen
-                                    ></iframe>
-                                </div>
-
-                                <div class="music-footer">
-                                    <span class="music-indicator"></span>
-                                    <span>NOW PLAYING</span>
-                                    <span class="music-equalizer" aria-hidden="true">♫</span>
-                                </div>
-
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <button
-                    class="favorite-shuffle"
-                    type="button"
-                    id="favorite-shuffle"
-                    aria-label="Open music player"
-                    aria-pressed="false"
-                    title="Open music player"
-                >→</button>
-
-            </div>
+            <p class="globe-hint">DRAG TO ROTATE <span>·</span> SCROLL TO ZOOM</p>
         </div>
 
         <p class="hero-index reveal">
@@ -257,7 +154,7 @@
 
             <div class="heading-row">
                 <h2 id="portfolio-title">
-                    What i've been working on<span class="heading-period">.</span>
+                    What I've been working on<span class="heading-period">.</span>
                 </h2>
                 <p>Research, analysis, and projects.</p>
             </div>
@@ -273,7 +170,7 @@
                         <p>
                             An Excel-based stock screener for organizing
                             and comparing publicly traded companies
-                            using financial metrics. - Tracked using live data from LSEG Data &amp; Analytics.
+                            using financial metrics, with live data from LSEG Data &amp; Analytics.
                         </p>
                     </div>
                 </div>
@@ -314,7 +211,7 @@
 
                 <p>
                     A simple currency converter featuring live exchange rates,
-                    with a dedicated section for the latest currency and foreign exchange news. 
+                    with a dedicated section for the latest currency and foreign exchange news.
                     <br>
                     Recently updated for a newer look and QoL changes.
                 </p>
@@ -336,7 +233,7 @@
 
                 <p>
                     An equity valuation project on The Home Depot. I am building a comprehensive investment thesis on The Home Depot through financial modeling, valuation, and industry analysis.
-                    - Work in progress.
+                    This project is currently in progress.
                 </p>
 
                 <div class="project-preview">
@@ -515,8 +412,7 @@
 </footer>
 
 
-<script src="https://unpkg.com/minesweeper@1.0.5/dist/minesweeper.js"></script>
-
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
 <script>
 (() => {
 
@@ -631,8 +527,8 @@
         const fitZoom = window.matchMedia(
             "(max-width: 640px)"
         ).matches
-            ? 88
-            : 75;
+            ? 76
+            : 62;
 
         let zoom = fitZoom;
 
@@ -667,711 +563,291 @@
     }
 
 
-    /* 3. MINESWEEPER */
+    /* 3. INTERACTIVE EARTH */
 
-    function initializeMinesweeper() {
-        const boardElement =
-            document.getElementById("mine-board");
+    function initializeGlobe() {
+        const stage = document.getElementById("globe-stage");
+        const canvas = document.getElementById("earth-canvas");
+        const loading = document.getElementById("globe-loading");
 
-        const mineCount =
-            document.getElementById("mine-count");
-
-        const gameTimer =
-            document.getElementById("game-timer");
-
-        const gameMessage =
-            document.getElementById("game-message");
-
-        const newGameButton =
-            document.querySelector("[data-new-game]");
-
-        const modeButtons =
-            document.querySelectorAll("[data-mode]");
-
-        if (
-            !window.minesweeper ||
-            !minesweeper.Board ||
-            !minesweeper.generateMineArray
-        ) {
-            gameMessage.textContent =
-                "Minesweeper could not load. Please refresh the page.";
-
-            newGameButton.disabled = true;
-
-            modeButtons.forEach(
-                button => button.disabled = true
-            );
-
+        if (!stage || !canvas || !window.THREE) {
+            if (loading) loading.textContent = "Earth could not load.";
             return;
         }
 
-        const ROWS = 9;
-        const COLS = 9;
-        const MINES = 10;
+        const reducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
 
-        let gameBoard;
-        let gameMode = "reveal";
-        let hasOpenedCell = false;
-        let elapsedSeconds = 0;
-        let timerStartedAt = 0;
-        let timerId = null;
-        let cells = [];
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 100);
+        camera.position.z = 4.5;
 
-        function isGameFinished() {
-            const state = gameBoard.state();
+        const renderer = new THREE.WebGLRenderer({
+            canvas,
+            alpha: true,
+            antialias: true
+        });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 
-            return (
-                state === minesweeper.BoardStateEnum.WON ||
-                state === minesweeper.BoardStateEnum.LOST
+        const globeRadius = 1.2;
+        const earth = new THREE.Mesh(
+            new THREE.SphereGeometry(globeRadius, 96, 96),
+            new THREE.MeshBasicMaterial({
+                color: 0xffffff,
+                transparent: true,
+                opacity: 0.045,
+                depthWrite: true
+            })
+        );
+        scene.add(earth);
+
+
+        const outlinePoints = Array.from({ length: 129 }, (_, index) => {
+            const angle = (index / 128) * Math.PI * 2;
+            return new THREE.Vector3(
+                Math.cos(angle) * globeRadius * 1.04,
+                Math.sin(angle) * globeRadius * 1.04,
+                0
             );
-        }
-
-        function updateTimerDisplay() {
-            const display =
-                String(elapsedSeconds).padStart(3, "0");
-
-            gameTimer.value = display;
-            gameTimer.textContent = display;
-        }
-
-        function startTimer() {
-            if (timerId) return;
-
-            timerStartedAt = performance.now();
-
-            timerId = setInterval(() => {
-                elapsedSeconds = Math.min(
-                    999,
-                    Math.floor(
-                        (performance.now() - timerStartedAt) / 1000
-                    )
-                );
-
-                updateTimerDisplay();
-            }, 100);
-        }
-
-        function stopTimer() {
-            if (timerId) {
-                clearInterval(timerId);
-                timerId = null;
-            }
-        }
-
-        function renderBoard() {
-            boardElement.innerHTML = "";
-            cells = [];
-
-            for (let row = 0; row < ROWS; row++) {
-                const rowElement =
-                    document.createElement("div");
-
-                rowElement.className = "mine-row";
-                rowElement.setAttribute("role", "row");
-
-                cells[row] = [];
-
-                for (let col = 0; col < COLS; col++) {
-                    const button =
-                        document.createElement("button");
-
-                    button.type = "button";
-                    button.className = "mine-cell";
-                    button.setAttribute("role", "gridcell");
-                    button.dataset.row = row;
-                    button.dataset.col = col;
-                    button.tabIndex =
-                        row === 0 && col === 0 ? 0 : -1;
-
-                    button.addEventListener(
-                        "click",
-                        handleCellClick
-                    );
-
-                    button.addEventListener(
-                        "contextmenu",
-                        handleFlagClick
-                    );
-
-                    button.addEventListener(
-                        "keydown",
-                        handleCellKeydown
-                    );
-
-                    cells[row][col] = button;
-                    rowElement.appendChild(button);
-                }
-
-                boardElement.appendChild(rowElement);
-            }
-        }
-
-        function cellLabel(
-            row,
-            col,
-            cell,
-            isOpen,
-            isMineShown
-        ) {
-            const name =
-                `Row ${row + 1}, column ${col + 1}, `;
-
-            if (
-                cell.flag ===
-                    minesweeper.CellFlagEnum.EXCLAMATION &&
-                !isMineShown
-            ) {
-                return name + "flagged";
-            }
-
-            if (!isOpen) {
-                return name + "covered";
-            }
-
-            if (cell.isMine) {
-                return name + "mine";
-            }
-
-            if (cell.numAdjacentMines === 0) {
-                return name + "empty";
-            }
-
-            return (
-                name +
-                `${cell.numAdjacentMines} adjacent mines`
-            );
-        }
-
-        function updateGame() {
-            const grid = gameBoard.grid();
-            let flags = 0;
-
-            const isLost =
-                gameBoard.state() ===
-                minesweeper.BoardStateEnum.LOST;
-
-            for (let row = 0; row < ROWS; row++) {
-                for (let col = 0; col < COLS; col++) {
-
-                    const current = grid[row][col];
-                    const button = cells[row][col];
-
-                    const isMineShown =
-                        isLost && current.isMine;
-
-                    const isOpen =
-                        current.state ===
-                            minesweeper.CellStateEnum.OPEN ||
-                        isMineShown;
-
-                    button.className = "mine-cell";
-                    button.textContent = "";
-                    button.removeAttribute("data-number");
-
-                    if (
-                        current.flag ===
-                        minesweeper.CellFlagEnum.EXCLAMATION
-                    ) {
-                        flags++;
-                        button.classList.add("is-flagged");
-                        button.textContent = "⚑";
-                    }
-
-                    if (isOpen) {
-                        button.classList.add("is-open");
-
-                        if (current.isMine) {
-                            button.classList.add("is-mine");
-                            button.textContent = "✹";
-                        } else if (
-                            current.numAdjacentMines > 0
-                        ) {
-                            button.dataset.number =
-                                current.numAdjacentMines;
-
-                            button.textContent =
-                                current.numAdjacentMines;
-                        }
-                    }
-
-                    if (
-                        isLost &&
-                        current.flag ===
-                            minesweeper.CellFlagEnum.EXCLAMATION &&
-                        !current.isMine
-                    ) {
-                        button.classList.add("is-wrong-flag");
-                        button.textContent = "×";
-                    }
-
-                    button.setAttribute(
-                        "aria-label",
-                        cellLabel(
-                            row,
-                            col,
-                            current,
-                            isOpen,
-                            isMineShown
-                        )
-                    );
-                }
-            }
-
-            const remaining =
-                String(MINES - flags).padStart(3, "0");
-
-            mineCount.value = remaining;
-            mineCount.textContent = remaining;
-
-            boardElement.classList.toggle(
-                "is-finished",
-                isGameFinished()
-            );
-        }
-
-        function keepFirstRevealSafe(row, col) {
-            if (
-                hasOpenedCell ||
-                !gameBoard.cell(col, row).isMine
-            ) {
-                return;
-            }
-
-            const savedFlags = [];
-            const grid = gameBoard.grid();
-
-            for (let flagRow = 0; flagRow < ROWS; flagRow++) {
-                for (
-                    let flagCol = 0;
-                    flagCol < COLS;
-                    flagCol++
-                ) {
-                    if (
-                        grid[flagRow][flagCol].flag ===
-                        minesweeper.CellFlagEnum.EXCLAMATION
-                    ) {
-                        savedFlags.push({
-                            row: flagRow,
-                            col: flagCol
-                        });
-                    }
-                }
-            }
-
-            let attempts = 0;
-
-            do {
-                gameBoard =
-                    new minesweeper.Board(
-                        minesweeper.generateMineArray({
-                            rows: ROWS,
-                            cols: COLS,
-                            mines: MINES
-                        })
-                    );
-
-                attempts++;
-            } while (
-                gameBoard.cell(col, row).isMine &&
-                attempts < 100
-            );
-
-            savedFlags.forEach(position => {
-                gameBoard.cycleCellFlag(
-                    position.col,
-                    position.row
-                );
-            });
-        }
-
-        function checkForWin() {
-            const grid = gameBoard.grid();
-            let allSafeOpen = true;
-
-            for (let row = 0; row < ROWS; row++) {
-                for (let col = 0; col < COLS; col++) {
-                    const cell = grid[row][col];
-
-                    if (
-                        !cell.isMine &&
-                        cell.state !==
-                            minesweeper.CellStateEnum.OPEN
-                    ) {
-                        allSafeOpen = false;
-                    }
-                }
-            }
-
-            if (!allSafeOpen) return;
-
-            for (let row = 0; row < ROWS; row++) {
-                for (let col = 0; col < COLS; col++) {
-                    const cell =
-                        gameBoard.cell(col, row);
-
-                    if (
-                        cell.isMine &&
-                        cell.flag !==
-                            minesweeper.CellFlagEnum.EXCLAMATION
-                    ) {
-                        gameBoard.cycleCellFlag(
-                            col,
-                            row
-                        );
-                    }
-                }
-            }
-        }
-
-        function finishGame() {
-            if (!isGameFinished()) return;
-
-            stopTimer();
-
-            if (
-                gameBoard.state() ===
-                minesweeper.BoardStateEnum.LOST
-            ) {
-                gameMessage.textContent =
-                    "Boom. Try another board.";
-            }
-
-            if (
-                gameBoard.state() ===
-                minesweeper.BoardStateEnum.WON
-            ) {
-                gameMessage.textContent =
-                    "Board cleared. Nice work.";
-            }
-        }
-
-        function toggleFlag(row, col) {
-            if (isGameFinished()) return;
-
-            const cell =
-                gameBoard.cell(col, row);
-
-            if (
-                cell.state ===
-                minesweeper.CellStateEnum.OPEN
-            ) {
-                return;
-            }
-
-            if (
-                cell.flag ===
-                minesweeper.CellFlagEnum.EXCLAMATION
-            ) {
-                gameBoard.cycleCellFlag(col, row);
-                gameBoard.cycleCellFlag(col, row);
-            } else {
-                gameBoard.cycleCellFlag(col, row);
-            }
-
-            updateGame();
-
-            if (!hasOpenedCell) {
-                gameMessage.textContent =
-                    cell.flag ===
-                    minesweeper.CellFlagEnum.EXCLAMATION
-                        ? "Flag placed. Your first reveal will be safe."
-                        : "Flag removed. Your first reveal will be safe.";
-            }
-        }
-
-        function handleCellClick(event) {
-            const row =
-                Number(event.currentTarget.dataset.row);
-
-            const col =
-                Number(event.currentTarget.dataset.col);
-
-            const cell =
-                gameBoard.cell(col, row);
-
-            if (isGameFinished()) return;
-
-            if (gameMode === "flag") {
-                toggleFlag(row, col);
-                return;
-            }
-
-            if (
-                cell.state ===
-                    minesweeper.CellStateEnum.OPEN &&
-                cell.numAdjacentMines > 0
-            ) {
-                const positions = [];
-
-                for (
-                    let neighborRow =
-                        Math.max(0, row - 1);
-                    neighborRow <=
-                        Math.min(ROWS - 1, row + 1);
-                    neighborRow++
-                ) {
-                    for (
-                        let neighborCol =
-                            Math.max(0, col - 1);
-                        neighborCol <=
-                            Math.min(COLS - 1, col + 1);
-                        neighborCol++
-                    ) {
-                        if (
-                            neighborRow !== row ||
-                            neighborCol !== col
-                        ) {
-                            positions.push({
-                                row: neighborRow,
-                                col: neighborCol
-                            });
-                        }
-                    }
-                }
-
-                const flagged =
-                    positions.filter(position => {
-                        return (
-                            gameBoard.cell(
-                                position.col,
-                                position.row
-                            ).flag ===
-                            minesweeper.CellFlagEnum.EXCLAMATION
-                        );
-                    }).length;
-
-                if (
-                    flagged === cell.numAdjacentMines
-                ) {
-                    positions.forEach(position => {
-                        const neighbor =
-                            gameBoard.cell(
-                                position.col,
-                                position.row
-                            );
-
-                        if (
-                            neighbor.state ===
-                                minesweeper.CellStateEnum.CLOSED &&
-                            neighbor.flag ===
-                                minesweeper.CellFlagEnum.NONE &&
-                            !isGameFinished()
-                        ) {
-                            gameBoard.openCell(
-                                position.col,
-                                position.row
-                            );
-                        }
-                    });
-                }
-
-            } else if (
-                cell.state ===
-                    minesweeper.CellStateEnum.CLOSED &&
-                cell.flag ===
-                    minesweeper.CellFlagEnum.NONE
-            ) {
-                keepFirstRevealSafe(row, col);
-                startTimer();
-
-                gameBoard.openCell(col, row);
-                hasOpenedCell = true;
-
-                if (!isGameFinished()) {
-                    gameMessage.textContent =
-                        "Good start. Clear the board without hitting a mine.";
-                }
-            }
-
-            checkForWin();
-            updateGame();
-            finishGame();
-        }
-
-        function handleFlagClick(event) {
-            event.preventDefault();
-
-            toggleFlag(
-                Number(event.currentTarget.dataset.row),
-                Number(event.currentTarget.dataset.col)
-            );
-        }
-
-        function handleCellKeydown(event) {
-            const row =
-                Number(event.currentTarget.dataset.row);
-
-            const col =
-                Number(event.currentTarget.dataset.col);
-
-            let nextRow = row;
-            let nextCol = col;
-
-            switch (event.key) {
-                case "ArrowUp":
-                    nextRow--;
-                    break;
-
-                case "ArrowDown":
-                    nextRow++;
-                    break;
-
-                case "ArrowLeft":
-                    nextCol--;
-                    break;
-
-                case "ArrowRight":
-                    nextCol++;
-                    break;
-
-                default:
-                    return;
-            }
-
-            event.preventDefault();
-
-            nextRow =
-                Math.max(
-                    0,
-                    Math.min(ROWS - 1, nextRow)
-                );
-
-            nextCol =
-                Math.max(
-                    0,
-                    Math.min(COLS - 1, nextCol)
-                );
-
-            cells[row][col].tabIndex = -1;
-            cells[nextRow][nextCol].tabIndex = 0;
-            cells[nextRow][nextCol].focus();
-        }
-
-        modeButtons.forEach(button => {
-            button.addEventListener("click", () => {
-                gameMode = button.dataset.mode;
-
-                modeButtons.forEach(modeButton => {
-                    modeButton.setAttribute(
-                        "aria-pressed",
-                        String(modeButton === button)
-                    );
-                });
-
-                gameMessage.textContent =
-                    gameMode === "flag"
-                        ? "Choose a square to flag."
-                        : "Pick a square to reveal.";
-            });
+        });
+        const globeOutline = new THREE.LineLoop(
+            new THREE.BufferGeometry().setFromPoints(outlinePoints),
+            new THREE.LineBasicMaterial({
+                color: document.documentElement.dataset.theme === "dark" ? 0xffffff : 0x454545,
+                transparent: true,
+                opacity: 0.95
+            })
+        );
+        globeOutline.renderOrder = 4;
+        scene.add(globeOutline);
+
+
+        const countryLineMaterial = new THREE.LineBasicMaterial({
+            color: document.documentElement.dataset.theme === "dark" ? 0xffffff : 0x454545,
+            transparent: true,
+            opacity: 0.82,
+            depthTest: true,
+            depthWrite: false
+        });
+        const updateGlobeLineColor = () => {
+            const lineColor = document.documentElement.dataset.theme === "dark" ? 0xffffff : 0x454545;
+            globeOutline.material.color.setHex(lineColor);
+            countryLineMaterial.color.setHex(lineColor);
+        };
+        updateGlobeLineColor();
+
+        const outlineThemeObserver = new MutationObserver(updateGlobeLineColor);
+        outlineThemeObserver.observe(document.documentElement, {
+            attributes: true,
+            attributeFilter: ["data-theme"]
         });
 
-        function startNewGame() {
-            stopTimer();
+        fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json")
+            .then(response => {
+                if (!response.ok) throw new Error("Country map could not load.");
+                return response.json();
+            })
+            .then(topology => {
+                const [scaleX, scaleY] = topology.transform.scale;
+                const [translateX, translateY] = topology.transform.translate;
 
-            elapsedSeconds = 0;
-            timerStartedAt = 0;
-            hasOpenedCell = false;
-            gameMode = "reveal";
+                topology.arcs.forEach(arc => {
+                    let x = 0;
+                    let y = 0;
+                    const points = arc.map(([deltaX, deltaY]) => {
+                        x += deltaX;
+                        y += deltaY;
+                        const longitude = x * scaleX + translateX;
+                        const latitude = y * scaleY + translateY;
+                        const latitudeRadians = THREE.MathUtils.degToRad(latitude);
+                        const longitudeRadians = THREE.MathUtils.degToRad(longitude);
 
-            updateTimerDisplay();
+                        return new THREE.Vector3(
+                            Math.cos(latitudeRadians) * Math.sin(longitudeRadians),
+                            Math.sin(latitudeRadians),
+                            Math.cos(latitudeRadians) * Math.cos(longitudeRadians)
+                        ).multiplyScalar(globeRadius + 0.008);
+                    });
 
-            gameMessage.textContent =
-                "Pick a square to start.";
+                    if (points.length > 1) {
+                        const border = new THREE.Line(
+                            new THREE.BufferGeometry().setFromPoints(points),
+                            countryLineMaterial
+                        );
+                        border.renderOrder = 2;
+                        earth.add(border);
+                    }
+                });
 
-            modeButtons.forEach(button => {
-                button.setAttribute(
-                    "aria-pressed",
-                    String(
-                        button.dataset.mode === "reveal"
-                    )
-                );
+                if (loading) loading.remove();
+            })
+            .catch(() => {
+                if (loading) loading.textContent = "Country lines could not load.";
             });
 
-            gameBoard =
-                new minesweeper.Board(
-                    minesweeper.generateMineArray({
-                        rows: ROWS,
-                        cols: COLS,
-                        mines: MINES
-                    })
-                );
+        const cities = [
+            { name: "Los Angeles", lat: 34.0522, lon: -118.2437 },
+            { name: "Mexico City", lat: 19.4326, lon: -99.1332 },
+            { name: "New York", lat: 40.7128, lon: -74.006 },
+            { name: "Toronto", lat: 43.6532, lon: -79.3832 },
+            { name: "Rio de Janeiro", lat: -22.9068, lon: -43.1729 },
+            { name: "Buenos Aires", lat: -34.6037, lon: -58.3816 },
+            { name: "London", lat: 51.5072, lon: -0.1276 },
+            { name: "Paris", lat: 48.8566, lon: 2.3522 },
+            { name: "Lagos", lat: 6.5244, lon: 3.3792 },
+            { name: "Cairo", lat: 30.0444, lon: 31.2357 },
+            { name: "Nairobi", lat: -1.2921, lon: 36.8219 },
+            { name: "Johannesburg", lat: -26.2041, lon: 28.0473 },
+            { name: "Istanbul", lat: 41.0082, lon: 28.9784 },
+            { name: "Dubai", lat: 25.2048, lon: 55.2708 },
+            { name: "Mumbai", lat: 19.076, lon: 72.8777 },
+            { name: "Bangkok", lat: 13.7563, lon: 100.5018 },
+            { name: "Singapore", lat: 1.3521, lon: 103.8198 },
+            { name: "Beijing", lat: 39.9042, lon: 116.4074 },
+            { name: "Seoul", lat: 37.5665, lon: 126.978 },
+            { name: "Tokyo", lat: 35.6762, lon: 139.6503 },
+            { name: "Sydney", lat: -33.8688, lon: 151.2093 }
+        ];
 
-            renderBoard();
-            updateGame();
+        const cityPopups = cities.map(city => {
+            const latitude = THREE.MathUtils.degToRad(city.lat);
+            const longitude = THREE.MathUtils.degToRad(city.lon);
+            const direction = new THREE.Vector3(
+                Math.cos(latitude) * Math.sin(longitude),
+                Math.sin(latitude),
+                Math.cos(latitude) * Math.cos(longitude)
+            ).normalize();
+
+            const label = document.createElement("span");
+            label.className = "globe-city-label";
+            label.textContent = city.name;
+            label.setAttribute("aria-hidden", "true");
+            stage.appendChild(label);
+
+            return { direction, label };
+        });
+
+        let dragging = false;
+        let previousX = 0;
+        let previousY = 0;
+        let velocityX = 0;
+        let velocityY = 0;
+        let zoom = 4.5;
+
+        function resizeGlobe() {
+            const width = stage.clientWidth;
+            const height = stage.clientHeight;
+            if (!width || !height) return;
+
+            renderer.setSize(width, height, false);
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
         }
 
-        newGameButton.addEventListener(
-            "click",
-            startNewGame
-        );
+        const resizeObserver = new ResizeObserver(resizeGlobe);
+        resizeObserver.observe(stage);
+        resizeGlobe();
 
-        startNewGame();
+        canvas.addEventListener("pointerdown", event => {
+            dragging = true;
+            previousX = event.clientX;
+            previousY = event.clientY;
+            velocityX = 0;
+            velocityY = 0;
+            canvas.setPointerCapture(event.pointerId);
+            canvas.classList.add("is-dragging");
+        });
+
+        canvas.addEventListener("pointermove", event => {
+            if (!dragging) return;
+
+            const deltaX = event.clientX - previousX;
+            const deltaY = event.clientY - previousY;
+            velocityX = deltaX * 0.005;
+            velocityY = deltaY * 0.005;
+            earth.rotation.y += velocityX;
+            earth.rotation.x += velocityY;
+            earth.rotation.x = Math.max(
+                -Math.PI / 2,
+                Math.min(Math.PI / 2, earth.rotation.x)
+            );
+            previousX = event.clientX;
+            previousY = event.clientY;
+        });
+
+        function stopDragging() {
+            dragging = false;
+            canvas.classList.remove("is-dragging");
+        }
+
+        canvas.addEventListener("pointerup", stopDragging);
+        canvas.addEventListener("pointercancel", stopDragging);
+
+        canvas.addEventListener("wheel", event => {
+            event.preventDefault();
+            zoom = Math.max(4, Math.min(6.2, zoom + event.deltaY * 0.003));
+            camera.position.z = zoom;
+        }, { passive: false });
+
+        let previousTime = 0;
+
+        function animate(time) {
+            requestAnimationFrame(animate);
+
+            const delta = Math.min((time - previousTime) / 1000, 0.05);
+            previousTime = time;
+
+            if (!dragging) {
+                if (!reducedMotion) earth.rotation.y += delta * 0.12;
+                earth.rotation.y += velocityX * 0.8;
+                earth.rotation.x += velocityY * 0.8;
+                velocityX *= 0.94;
+                velocityY *= 0.94;
+            }
+
+            earth.updateMatrixWorld(true);
+            camera.updateMatrixWorld(true);
+            const cameraPosition = camera.getWorldPosition(new THREE.Vector3());
+
+            const cityStates = cityPopups.map(city => {
+                const normal = city.direction.clone().applyQuaternion(earth.quaternion).normalize();
+                const worldPosition = city.direction.clone()
+                    .multiplyScalar(globeRadius + 0.01)
+                    .applyQuaternion(earth.quaternion);
+                const towardCamera = cameraPosition.clone().sub(worldPosition).normalize();
+                const projected = worldPosition.clone().project(camera);
+                const frontness = normal.dot(towardCamera);
+
+                return {
+                    city,
+                    projected,
+                    visible: frontness > 0.78 && projected.z >= -1 && projected.z <= 1,
+                    frontness
+                };
+            });
+            const activeCity = cityStates
+                .filter(state => state.visible)
+                .sort((a, b) => b.frontness - a.frontness)[0];
+
+            cityPopups.forEach(city => {
+                const isActive = activeCity?.city === city;
+                city.label.classList.toggle("is-visible", isActive);
+
+                if (isActive) {
+                    city.label.style.left = `${(activeCity.projected.x * 0.5 + 0.5) * stage.clientWidth}px`;
+                    city.label.style.top = `${(-activeCity.projected.y * 0.5 + 0.5) * stage.clientHeight}px`;
+                }
+            });
+
+            renderer.render(scene, camera);
+        }
+
+        requestAnimationFrame(animate);
     }
 
 
-    /* 4. MUSIC PLAYER FLIP */
-
-    function initializeFavoriteShuffle() {
-        const wrapper =
-            document.querySelector(".game-wrapper");
-
-        const shuffleButton =
-            document.getElementById("favorite-shuffle");
-
-        const video =
-            document.getElementById("favorite-video");
-
-        if (!wrapper || !shuffleButton || !video) {
-            return;
-        }
-
-        let musicOpen = false;
-
-        function setMusicView(open) {
-            musicOpen = open;
-
-            wrapper.classList.toggle(
-                "is-music",
-                musicOpen
-            );
-
-            shuffleButton.textContent =
-                musicOpen ? "←" : "→";
-
-            shuffleButton.setAttribute(
-                "aria-label",
-                musicOpen
-                    ? "Return to Minesweeper"
-                    : "Open music player"
-            );
-
-            shuffleButton.setAttribute(
-                "aria-pressed",
-                String(musicOpen)
-            );
-
-            shuffleButton.title =
-                musicOpen
-                    ? "Return to Minesweeper"
-                    : "Open music player";
-
-            if (musicOpen) {
-                video.src = video.dataset.src;
-            } else {
-                video.src = "about:blank";
-            }
-        }
-
-        shuffleButton.addEventListener(
-            "click",
-            () => {
-                setMusicView(!musicOpen);
-            }
-        );
-    }
-
-
-    /* 5. EMAIL COPY */
+    /* 4. EMAIL COPY */
 
     function initializeEmailCopy() {
         const emailButton =
@@ -1457,7 +933,7 @@
     }
 
 
-    /* 6. IMAGE HOVER / 3D TILT
+    /* 5. IMAGE HOVER / 3D TILT
        Only applies to project and astrophotography images.
        The resume image is intentionally excluded.
     */
@@ -1571,7 +1047,7 @@
     }
 
 
-    /* 7. SCROLL REVEAL */
+    /* 6. SCROLL REVEAL */
 
     function initializeReveal() {
         const revealElements =
@@ -1623,12 +1099,11 @@
     }
 
 
-    /* 8. INITIALIZE EVERYTHING */
+    /* 7. INITIALIZE EVERYTHING */
 
     initializeTheme();
     initializeResumeZoom();
-    initializeMinesweeper();
-    initializeFavoriteShuffle();
+    initializeGlobe();
     initializeEmailCopy();
     initializeImageTilt();
     initializeReveal();
